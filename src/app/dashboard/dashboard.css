@@ -1,0 +1,9 @@
+button{
+    background-color: Azure;
+    font-size: 2rem;
+    margin:2.0rem;
+    border: none;
+    color: black;
+    display: flex;
+    border-radius: 4px;
+}
