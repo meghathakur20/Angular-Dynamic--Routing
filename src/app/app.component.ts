@@ -5,6 +5,7 @@ import { Dashboard } from './dashboard/dashboard';
 @Component({
   selector: 'app-root',
   imports:[RouterOutlet, Dashboard],
+  standalone:true,
   template: `
 
 <app-dashboard></app-dashboard>
